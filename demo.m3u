@@ -1,0 +1,187 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="demo1.freak" tvg-name="Demo News 1 HD" tvg-chno="1" group-title="Demo · Nachrichten",Demo News 1 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo2.freak" tvg-name="Demo News 2 HD" tvg-chno="2" group-title="Demo · Nachrichten",Demo News 2 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo3.freak" tvg-name="Demo News 3 HD" tvg-chno="3" group-title="Demo · Nachrichten",Demo News 3 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo4.freak" tvg-name="Demo News 4 HD" tvg-chno="4" group-title="Demo · Nachrichten",Demo News 4 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo5.freak" tvg-name="Demo News 5 HD" tvg-chno="5" group-title="Demo · Nachrichten",Demo News 5 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo6.freak" tvg-name="Demo News 6 HD" tvg-chno="6" group-title="Demo · Nachrichten",Demo News 6 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo7.freak" tvg-name="Demo News 7 HD" tvg-chno="7" group-title="Demo · Nachrichten",Demo News 7 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo8.freak" tvg-name="Demo News 8 HD" tvg-chno="8" group-title="Demo · Nachrichten",Demo News 8 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo9.freak" tvg-name="Demo News 9 HD" tvg-chno="9" group-title="Demo · Nachrichten",Demo News 9 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo10.freak" tvg-name="Demo News 10 HD" tvg-chno="10" group-title="Demo · Nachrichten",Demo News 10 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo11.freak" tvg-name="Demo Sport 1 HD" tvg-chno="11" group-title="Demo · Sport",Demo Sport 1 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo12.freak" tvg-name="Demo Sport 2 HD" tvg-chno="12" group-title="Demo · Sport",Demo Sport 2 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo13.freak" tvg-name="Demo Sport 3 HD" tvg-chno="13" group-title="Demo · Sport",Demo Sport 3 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo14.freak" tvg-name="Demo Sport 4 HD" tvg-chno="14" group-title="Demo · Sport",Demo Sport 4 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo15.freak" tvg-name="Demo Sport 5 HD" tvg-chno="15" group-title="Demo · Sport",Demo Sport 5 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo16.freak" tvg-name="Demo Sport 6 HD" tvg-chno="16" group-title="Demo · Sport",Demo Sport 6 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo17.freak" tvg-name="Demo Sport 7 HD" tvg-chno="17" group-title="Demo · Sport",Demo Sport 7 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo18.freak" tvg-name="Demo Sport 8 HD" tvg-chno="18" group-title="Demo · Sport",Demo Sport 8 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo19.freak" tvg-name="Demo Sport 9 HD" tvg-chno="19" group-title="Demo · Sport",Demo Sport 9 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo20.freak" tvg-name="Demo Sport 10 HD" tvg-chno="20" group-title="Demo · Sport",Demo Sport 10 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo21.freak" tvg-name="Demo Kids 1 HD" tvg-chno="21" group-title="Demo · Kinder",Demo Kids 1 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo22.freak" tvg-name="Demo Kids 2 HD" tvg-chno="22" group-title="Demo · Kinder",Demo Kids 2 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo23.freak" tvg-name="Demo Kids 3 HD" tvg-chno="23" group-title="Demo · Kinder",Demo Kids 3 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo24.freak" tvg-name="Demo Kids 4 HD" tvg-chno="24" group-title="Demo · Kinder",Demo Kids 4 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo25.freak" tvg-name="Demo Kids 5 HD" tvg-chno="25" group-title="Demo · Kinder",Demo Kids 5 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo26.freak" tvg-name="Demo Kids 6 HD" tvg-chno="26" group-title="Demo · Kinder",Demo Kids 6 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo27.freak" tvg-name="Demo Kids 7 HD" tvg-chno="27" group-title="Demo · Kinder",Demo Kids 7 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo28.freak" tvg-name="Demo Kids 8 HD" tvg-chno="28" group-title="Demo · Kinder",Demo Kids 8 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo29.freak" tvg-name="Demo Kids 9 HD" tvg-chno="29" group-title="Demo · Kinder",Demo Kids 9 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo30.freak" tvg-name="Demo Kids 10 HD" tvg-chno="30" group-title="Demo · Kinder",Demo Kids 10 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo31.freak" tvg-name="Demo Doku 1 HD" tvg-chno="31" group-title="Demo · Doku",Demo Doku 1 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo32.freak" tvg-name="Demo Doku 2 HD" tvg-chno="32" group-title="Demo · Doku",Demo Doku 2 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo33.freak" tvg-name="Demo Doku 3 HD" tvg-chno="33" group-title="Demo · Doku",Demo Doku 3 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo34.freak" tvg-name="Demo Doku 4 HD" tvg-chno="34" group-title="Demo · Doku",Demo Doku 4 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo35.freak" tvg-name="Demo Doku 5 HD" tvg-chno="35" group-title="Demo · Doku",Demo Doku 5 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo36.freak" tvg-name="Demo Doku 6 HD" tvg-chno="36" group-title="Demo · Doku",Demo Doku 6 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo37.freak" tvg-name="Demo Doku 7 HD" tvg-chno="37" group-title="Demo · Doku",Demo Doku 7 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo38.freak" tvg-name="Demo Doku 8 HD" tvg-chno="38" group-title="Demo · Doku",Demo Doku 8 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo39.freak" tvg-name="Demo Doku 9 HD" tvg-chno="39" group-title="Demo · Doku",Demo Doku 9 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo40.freak" tvg-name="Demo Doku 10 HD" tvg-chno="40" group-title="Demo · Doku",Demo Doku 10 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo41.freak" tvg-name="Demo Kino 1 HD" tvg-chno="41" group-title="Demo · Film",Demo Kino 1 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo42.freak" tvg-name="Demo Kino 2 HD" tvg-chno="42" group-title="Demo · Film",Demo Kino 2 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo43.freak" tvg-name="Demo Kino 3 HD" tvg-chno="43" group-title="Demo · Film",Demo Kino 3 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo44.freak" tvg-name="Demo Kino 4 HD" tvg-chno="44" group-title="Demo · Film",Demo Kino 4 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo45.freak" tvg-name="Demo Kino 5 HD" tvg-chno="45" group-title="Demo · Film",Demo Kino 5 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo46.freak" tvg-name="Demo Kino 6 HD" tvg-chno="46" group-title="Demo · Film",Demo Kino 6 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo47.freak" tvg-name="Demo Kino 7 HD" tvg-chno="47" group-title="Demo · Film",Demo Kino 7 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo48.freak" tvg-name="Demo Kino 8 HD" tvg-chno="48" group-title="Demo · Film",Demo Kino 8 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo49.freak" tvg-name="Demo Kino 9 HD" tvg-chno="49" group-title="Demo · Film",Demo Kino 9 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo50.freak" tvg-name="Demo Kino 10 HD" tvg-chno="50" group-title="Demo · Film",Demo Kino 10 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo51.freak" tvg-name="Demo Music 1 HD" tvg-chno="51" group-title="Demo · Musik",Demo Music 1 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo52.freak" tvg-name="Demo Music 2 HD" tvg-chno="52" group-title="Demo · Musik",Demo Music 2 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo53.freak" tvg-name="Demo Music 3 HD" tvg-chno="53" group-title="Demo · Musik",Demo Music 3 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo54.freak" tvg-name="Demo Music 4 HD" tvg-chno="54" group-title="Demo · Musik",Demo Music 4 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo55.freak" tvg-name="Demo Music 5 HD" tvg-chno="55" group-title="Demo · Musik",Demo Music 5 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo56.freak" tvg-name="Demo Music 6 HD" tvg-chno="56" group-title="Demo · Musik",Demo Music 6 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo57.freak" tvg-name="Demo Music 7 HD" tvg-chno="57" group-title="Demo · Musik",Demo Music 7 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo58.freak" tvg-name="Demo Music 8 HD" tvg-chno="58" group-title="Demo · Musik",Demo Music 8 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo59.freak" tvg-name="Demo Music 9 HD" tvg-chno="59" group-title="Demo · Musik",Demo Music 9 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo60.freak" tvg-name="Demo Music 10 HD" tvg-chno="60" group-title="Demo · Musik",Demo Music 10 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo61.freak" tvg-name="Demo Austria 1 HD" tvg-chno="61" group-title="Demo · Österreich",Demo Austria 1 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo62.freak" tvg-name="Demo Austria 2 HD" tvg-chno="62" group-title="Demo · Österreich",Demo Austria 2 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo63.freak" tvg-name="Demo Austria 3 HD" tvg-chno="63" group-title="Demo · Österreich",Demo Austria 3 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo64.freak" tvg-name="Demo Austria 4 HD" tvg-chno="64" group-title="Demo · Österreich",Demo Austria 4 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo65.freak" tvg-name="Demo Austria 5 HD" tvg-chno="65" group-title="Demo · Österreich",Demo Austria 5 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo66.freak" tvg-name="Demo Austria 6 HD" tvg-chno="66" group-title="Demo · Österreich",Demo Austria 6 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo67.freak" tvg-name="Demo Austria 7 HD" tvg-chno="67" group-title="Demo · Österreich",Demo Austria 7 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo68.freak" tvg-name="Demo Austria 8 HD" tvg-chno="68" group-title="Demo · Österreich",Demo Austria 8 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo69.freak" tvg-name="Demo Austria 9 HD" tvg-chno="69" group-title="Demo · Österreich",Demo Austria 9 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo70.freak" tvg-name="Demo Austria 10 HD" tvg-chno="70" group-title="Demo · Österreich",Demo Austria 10 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo71.freak" tvg-name="Demo Serien 1 HD" tvg-chno="71" group-title="Demo · Serien",Demo Serien 1 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo72.freak" tvg-name="Demo Serien 2 HD" tvg-chno="72" group-title="Demo · Serien",Demo Serien 2 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="demo73.freak" tvg-name="Demo Serien 3 HD" tvg-chno="73" group-title="Demo · Serien",Demo Serien 3 HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo74.freak" tvg-name="Demo Serien 4 HD" tvg-chno="74" group-title="Demo · Serien",Demo Serien 4 HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo75.freak" tvg-name="Demo Serien 5 HD" tvg-chno="75" group-title="Demo · Serien",Demo Serien 5 HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo76.freak" tvg-name="Demo Serien 6 HD" tvg-chno="76" group-title="Demo · Serien",Demo Serien 6 HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="demo77.freak" tvg-name="Demo Serien 7 HD" tvg-chno="77" group-title="Demo · Serien",Demo Serien 7 HD
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo78.freak" tvg-name="Demo Serien 8 HD" tvg-chno="78" group-title="Demo · Serien",Demo Serien 8 HD
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo79.freak" tvg-name="Demo Serien 9 HD" tvg-chno="79" group-title="Demo · Serien",Demo Serien 9 HD
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8
+#EXTINF:-1 tvg-id="demo80.freak" tvg-name="Demo Serien 10 HD" tvg-chno="80" group-title="Demo · Serien",Demo Serien 10 HD
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-name="Big Buck Bunny" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" group-title="Filme · Animation",Big Buck Bunny
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-name="Elephants Dream" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg" group-title="Filme · Animation",Elephants Dream
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+#EXTINF:-1 tvg-name="Sintel" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg" group-title="Filme · Animation",Sintel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-name="Tears of Steel" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg" group-title="Filme · Animation",Tears of Steel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-name="For Bigger Blazes" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg" group-title="Filme · Kurzfilme",For Bigger Blazes
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
+#EXTINF:-1 tvg-name="For Bigger Escapes" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg" group-title="Filme · Kurzfilme",For Bigger Escapes
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
+#EXTINF:-1 tvg-name="For Bigger Fun" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerFun.jpg" group-title="Filme · Kurzfilme",For Bigger Fun
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4
+#EXTINF:-1 tvg-name="For Bigger Joyrides" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerJoyrides.jpg" group-title="Filme · Kurzfilme",For Bigger Joyrides
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4
+#EXTINF:-1 tvg-name="For Bigger Meltdowns" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerMeltdowns.jpg" group-title="Filme · Kurzfilme",For Bigger Meltdowns
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4
+#EXTINF:-1 tvg-name="Subaru Outback – Straße und Schotter" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/SubaruOutbackOnStreetAndDirt.jpg" group-title="Filme · Auto",Subaru Outback – Straße und Schotter
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4
+#EXTINF:-1 tvg-name="Volkswagen GTI im Test" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/VolkswagenGTIReview.jpg" group-title="Filme · Auto",Volkswagen GTI im Test
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4
+#EXTINF:-1 tvg-name="Unterwegs zum Bullrun" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/WeAreGoingOnBullrun.jpg" group-title="Filme · Auto",Unterwegs zum Bullrun
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4
+#EXTINF:-1 tvg-name="Was bekommt man für 1000?" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/WhatCarCanYouGetForAGrand.jpg" group-title="Filme · Auto",Was bekommt man für 1000?
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4
